@@ -4,24 +4,18 @@
 
 ## آزمایشگاه تعاملی اقتصاد کلان
 
-MacroLab برای تدریس و بررسی مدل‌های اقتصاد کلان با نمودارهای تعاملی طراحی شده و پس از نصب روی ویندوز به‌صورت آفلاین کار می‌کند.
+**نسخه جدید ویندوز در حال آماده‌سازی و آزمایش است.**
 
-### دریافت و نصب
+نسخه‌های ۰٫۱٫۱ و ۰٫۱٫۲ از دسترس عمومی خارج شده‌اند. در حال حاضر فایل نصبی برای دانلود در این مخزن وجود ندارد. پس از پایان آزمایش‌ها و تأیید نسخه جدید، فایل نصب و راهنمای آن در [صفحه انتشارها](https://github.com/mosbat79/MacroLab-Release/releases) قرار می‌گیرد.
 
-۱. [صفحهٔ انتشارها](https://github.com/mosbat79/MacroLab-Release/releases) را باز کنید. نسخه‌های دارای برچسب Pre-release آزمایشی‌اند.
-
-۲. در بخش Assets نسخهٔ موردنظر، فایل نصب ویندوز را انتخاب کنید. فایل‌های Source code نصب‌کننده نیستند. اگر فایل نصب فهرست نشده، هنوز برای آن نسخه در دسترس نیست.
-
-۳. نصب‌کننده را اجرا کنید و پس از پایان نصب، MacroLab را باز کنید.
-
-### گزارش مشکل
-
-در [بخش Issues](https://github.com/mosbat79/MacroLab-Release/issues) نسخهٔ برنامه و ویندوز، مراحل بروز مشکل و نتیجهٔ مورد انتظار را بنویسید. اطلاعات شخصی را از تصاویر حذف کنید.
+برای ارسال پیشنهاد یا گزارش مشکل از [بخش بازخورد](https://github.com/mosbat79/MacroLab-Release/issues) استفاده کنید.
 
 </div>
 
-## Windows downloads
+## Interactive Macroeconomics Teaching Laboratory
 
-Open [Releases](https://github.com/mosbat79/MacroLab-Release/releases) and select the Windows installer under **Assets** when available. Builds marked **Pre-release** are for testing. The automatic source archives do not install MacroLab.
+**A new Windows version is being prepared and tested.**
 
-[Report a problem](https://github.com/mosbat79/MacroLab-Release/issues) with your app version, Windows version and steps to reproduce it.
+Versions 0.1.1 and 0.1.2 have been withdrawn. No installer is currently available from this repository. Once testing and review are complete, the installer and instructions will appear on the [Releases page](https://github.com/mosbat79/MacroLab-Release/releases).
+
+[Share feedback or report an issue](https://github.com/mosbat79/MacroLab-Release/issues).
