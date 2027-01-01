@@ -1,21 +1,39 @@
-# MacroLab
+# MacroLab 0.1.3 · Windows x64
 
 <div dir="rtl">
 
 ## آزمایشگاه تعاملی اقتصاد کلان
 
-**نسخه جدید ویندوز در حال آماده‌سازی و آزمایش است.**
+MacroLab برای تدریس و بررسی مدل‌های اقتصاد کلان با نمودارهای تعاملی طراحی شده است. پس از نصب، برنامه به‌صورت آفلاین کار می‌کند.
 
-نسخه‌های ۰٫۱٫۱ و ۰٫۱٫۲ از دسترس عمومی خارج شده‌اند. در حال حاضر فایل نصبی برای دانلود در این مخزن وجود ندارد. پس از پایان آزمایش‌ها و تأیید نسخه جدید، فایل نصب و راهنمای آن در [صفحه انتشارها](https://github.com/mosbat79/MacroLab-Release/releases) قرار می‌گیرد.
+**[دانلود نصب‌کننده ویندوز ۶۴ بیتی](https://github.com/mosbat79/MacroLab-Release/releases/download/v0.1.3/MacroLab-Setup-0.1.3.exe)**
 
-برای ارسال پیشنهاد یا گزارش مشکل از [بخش بازخورد](https://github.com/mosbat79/MacroLab-Release/issues) استفاده کنید.
+۱. فایل نصب را دریافت و مقدار SHA-256 آن را با مقدار زیر مقایسه کنید. اگر یکسان نبودند، فایل را اجرا نکنید.
+
+۲. نصب‌کننده را اجرا کنید، مسیر نصب را انتخاب کنید و سپس MacroLab را باز کنید.
+
+۳. برای استفاده از اسلایدهای خود در کلاس، گزینه شروع جلسه را انتخاب کنید و فایل پاورپوینت را باز کنید.
+
+[گزارش مشکل یا پیشنهاد](https://github.com/mosbat79/MacroLab-Release/issues) · [همه انتشارها](https://github.com/mosbat79/MacroLab-Release/releases)
 
 </div>
 
 ## Interactive Macroeconomics Teaching Laboratory
 
-**A new Windows version is being prepared and tested.**
+[Download the Windows x64 installer](https://github.com/mosbat79/MacroLab-Release/releases/download/v0.1.3/MacroLab-Setup-0.1.3.exe). Compare its SHA-256 hash with the value below before running it. If they differ, do not run the file.
 
-Versions 0.1.1 and 0.1.2 have been withdrawn. No installer is currently available from this repository. Once testing and review are complete, the installer and instructions will appear on the [Releases page](https://github.com/mosbat79/MacroLab-Release/releases).
+Choose an installation folder and launch MacroLab. The interactive models work offline. To use your own PowerPoint slides, start a class session and select your presentation.
 
-[Share feedback or report an issue](https://github.com/mosbat79/MacroLab-Release/issues).
+[Feedback and issues](https://github.com/mosbat79/MacroLab-Release/issues) · [Release history](https://github.com/mosbat79/MacroLab-Release/releases)
+
+### SHA-256 · PowerShell
+
+Run in the folder containing the installer.
+
+```powershell
+Get-FileHash .\MacroLab-Setup-0.1.3.exe -Algorithm SHA256
+```
+
+```text
+7C4A6EFECF265F8C5B52C9B8B681192DFB72A326B9D102DE0E2D25B3FC1930E5
+```
