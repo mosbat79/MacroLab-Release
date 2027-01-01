@@ -1,42 +1,27 @@
-<div dir="ltr" align="left">
-
 # MacroLab
-**Interactive Macroeconomics Teaching Laboratory**
 
-MacroLab is an offline-first Windows desktop application for teaching and exploring macroeconomic models through interactive diagrams. Version 0.1 establishes the Persian RTL desktop shell and a model-independent graph engine.
+<div dir="rtl">
 
-## Requirements
-- Node.js 22+
-- npm 10+
+## آزمایشگاه تعاملی اقتصاد کلان
 
-## Development
-```bash
-npm install
-npm run electron:dev
-```
+MacroLab برای تدریس و بررسی مدل‌های اقتصاد کلان با نمودارهای تعاملی طراحی شده و پس از نصب روی ویندوز به‌صورت آفلاین کار می‌کند.
 
-For the browser-based UI preview only, use `npm run dev`.
+### دریافت و نصب
 
-## Quality checks
-```bash
-npm test
-npm run typecheck
-npm run build:web
-npm run build:electron
-```
+۱. [صفحهٔ انتشارها](https://github.com/mosbat79/MacroLab-Release/releases) را باز کنید. نسخه‌های دارای برچسب Pre-release آزمایشی‌اند.
 
-## Windows packaging
-```bash
-npm run dist:win
-```
+۲. در بخش Assets نسخهٔ موردنظر، فایل نصب ویندوز را انتخاب کنید. فایل‌های Source code نصب‌کننده نیستند. اگر فایل نصب فهرست نشده، هنوز برای آن نسخه در دسترس نیست.
 
-## Version 0.1 scope
-- Electron desktop shell with context isolation and Node integration disabled.
-- Persian RTL interface.
-- Interactive coordinate plane with free, horizontal, vertical, and curve-constrained movement.
-- Live mathematical coordinates, guide lines, pause, and reset.
-- Unit tests for coordinate transforms and interaction constraints.
+۳. نصب‌کننده را اجرا کنید و پس از پایان نصب، MacroLab را باز کنید.
 
-No external API, CDN, or runtime network connection is required. Dependencies are bundled at build time.
+### گزارش مشکل
+
+در [بخش Issues](https://github.com/mosbat79/MacroLab-Release/issues) نسخهٔ برنامه و ویندوز، مراحل بروز مشکل و نتیجهٔ مورد انتظار را بنویسید. اطلاعات شخصی را از تصاویر حذف کنید.
 
 </div>
+
+## Windows downloads
+
+Open [Releases](https://github.com/mosbat79/MacroLab-Release/releases) and select the Windows installer under **Assets** when available. Builds marked **Pre-release** are for testing. The automatic source archives do not install MacroLab.
+
+[Report a problem](https://github.com/mosbat79/MacroLab-Release/issues) with your app version, Windows version and steps to reproduce it.
